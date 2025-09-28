@@ -1,0 +1,10 @@
+Configs: {
+	TerraConfig: {
+		DisplayName: Terra Config
+
+		EnableFrogLegBoost: {
+			Label: Activer le boost Cuisses de grenouille sur les Bottes de Terra
+			Tooltip: ""
+		}
+	}
+}

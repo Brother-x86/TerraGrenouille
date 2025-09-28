@@ -1,0 +1,4 @@
+Mod qui ajoute aux Bottes de Terra l’effet des Cuisses de grenouille.
+Un bouton dans la config permet d’activer/désactiver le boost.
+
+Activer le boost vertical Cuisses de grenouille sur les Bottes de Terra

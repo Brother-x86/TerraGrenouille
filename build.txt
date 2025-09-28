@@ -1,0 +1,5 @@
+author = Brother
+version = 1.2
+displayName = Bottes Terra Grenouille (Boost vertical)
+homepage = 
+hideCode = false
